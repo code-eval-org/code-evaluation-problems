@@ -1,0 +1,41 @@
+# Problems
+
+One folder per problem. Each folder contains:
+
+| File | Content | Visibility |
+|---|---|---|
+| `metadata.json` | `id`, `title`, `time_limit_ms`, `memory_limit_mb`, `output_mode` | public fields |
+| `statement.md` | Problem statement shown by the API and the frontend | public |
+| `sample.json` | Example test cases, `is_hidden: false` | public |
+| `hidden.json` | Grading test cases, `is_hidden: true` | **private** |
+
+## Test case format
+
+Both JSON files hold an array of test cases:
+
+```json
+{
+  "id": "00000000-0000-0000-0001-000000000001",
+  "stdin": "2\n",
+  "expected_stdout": "4\n",
+  "is_hidden": false
+}
+```
+
+## Stable IDs
+
+Seeding is idempotent because every problem and every test case has a fixed UUID.
+
+- Problem ids look like `00000000-0000-0000-0000-00000000000N`.
+- Test case ids look like `00000000-0000-0000-000P-000000000NNN`, where `P` is the
+  problem number, `001`-`099` are sample tests and `101`-`199` are hidden tests.
+
+Never change the `id` of a test case that exists in a deployed database, and never reuse one.
+To change a test, edit its content and keep the id. To add a test, use the next free number.
+
+## Rules
+
+- `hidden.json` must never be copied into the API, worker or frontend images, and this
+  repository must stay private.
+- `expected_stdout` ends with a newline. Comparison is controlled by `output_mode`
+  (`normalized` ignores trailing whitespace, `exact` does not).
