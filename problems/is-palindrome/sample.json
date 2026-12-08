@@ -1,0 +1,14 @@
+[
+  {
+    "id": "00000000-0000-0000-0011-000000000001",
+    "stdin": "racecar\n",
+    "expected_stdout": "YES\n",
+    "is_hidden": false
+  },
+  {
+    "id": "00000000-0000-0000-0011-000000000002",
+    "stdin": "hello\n",
+    "expected_stdout": "NO\n",
+    "is_hidden": false
+  }
+]

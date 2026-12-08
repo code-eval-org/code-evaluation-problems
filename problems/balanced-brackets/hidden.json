@@ -1,0 +1,50 @@
+[
+  {
+    "id": "00000000-0000-0000-0006-000000000101",
+    "stdin": "(]\n",
+    "expected_stdout": "NO\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000102",
+    "stdin": "([)]\n",
+    "expected_stdout": "NO\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000103",
+    "stdin": "((()))\n",
+    "expected_stdout": "YES\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000104",
+    "stdin": "{[()()]}\n",
+    "expected_stdout": "YES\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000105",
+    "stdin": "{[(])}\n",
+    "expected_stdout": "NO\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000106",
+    "stdin": "(((((((((())))))))))\n",
+    "expected_stdout": "YES\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000107",
+    "stdin": "]\n",
+    "expected_stdout": "NO\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000108",
+    "stdin": "()[]{}\n",
+    "expected_stdout": "YES\n",
+    "is_hidden": true
+  }
+]

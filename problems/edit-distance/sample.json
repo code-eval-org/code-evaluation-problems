@@ -1,0 +1,14 @@
+[
+  {
+    "id": "00000000-0000-0000-0010-000000000001",
+    "stdin": "kitten\nsitting\n",
+    "expected_stdout": "3\n",
+    "is_hidden": false
+  },
+  {
+    "id": "00000000-0000-0000-0010-000000000002",
+    "stdin": "flaw\nlawn\n",
+    "expected_stdout": "2\n",
+    "is_hidden": false
+  }
+]
