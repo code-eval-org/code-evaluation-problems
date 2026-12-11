@@ -1,12 +1,12 @@
 [
   {
-    "id": "00000000-0000-0000-0007-000000000001",
+    "id": "00000000-0000-0000-0014-000000000001",
     "stdin": "hit\ncog\n6\nhot\ndot\ndog\nlot\nlog\ncog\n",
     "expected_stdout": "5",
     "is_hidden": false
   },
   {
-    "id": "00000000-0000-0000-0007-000000000002",
+    "id": "00000000-0000-0000-0014-000000000002",
     "stdin": "hit\ncog\n5\nhot\ndot\ndog\nlot\nlog\n",
     "expected_stdout": "-1",
     "is_hidden": false

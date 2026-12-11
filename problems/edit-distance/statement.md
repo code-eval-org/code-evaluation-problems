@@ -1,20 +1,17 @@
 # Edit Distance
 
-Given two strings `a` and `b`, find the minimum number of single-character operations needed to transform `a` into `b`.
-
-The allowed operations are:
-
-- insert one character,
-- delete one character,
-- replace one character with another.
+Compute the minimum number of single-character edits needed to turn string `a`
+into string `b`. Allowed edits are inserting a character, deleting a character,
+or replacing a character.
 
 ## Input
 
-The first line contains string `a`. The second line contains string `b`. Either string may be empty.
+The first line contains string `a` and the second line contains string `b`.
+Each string has at most 1000 characters and contains no spaces.
 
 ## Output
 
-Print the minimum number of operations.
+A single integer: the minimum edit distance between `a` and `b`.
 
 ## Example
 

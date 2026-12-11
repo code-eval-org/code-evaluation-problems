@@ -1,0 +1,50 @@
+[
+  {
+    "id": "00000000-0000-0000-0003-000000000101",
+    "stdin": "a\n",
+    "expected_stdout": "a\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0003-000000000102",
+    "stdin": "racecar\n",
+    "expected_stdout": "racecar\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0003-000000000103",
+    "stdin": "abcdefghij\n",
+    "expected_stdout": "jihgfedcba\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0003-000000000104",
+    "stdin": "Hello, World!\n",
+    "expected_stdout": "!dlroW ,olleH\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0003-000000000105",
+    "stdin": "12345\n",
+    "expected_stdout": "54321\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0003-000000000106",
+    "stdin": " spaces \n",
+    "expected_stdout": " secaps \n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0003-000000000107",
+    "stdin": "ab\n",
+    "expected_stdout": "ba\n",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0003-000000000108",
+    "stdin": "xyz XYZ\n",
+    "expected_stdout": "ZYX zyx\n",
+    "is_hidden": true
+  }
+]

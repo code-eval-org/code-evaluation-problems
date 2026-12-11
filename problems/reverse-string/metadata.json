@@ -1,0 +1,8 @@
+{
+  "id": "00000000-0000-0000-0000-000000000003",
+  "title": "Reverse String",
+  "difficulty": "easy",
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 128,
+  "output_mode": "normalized"
+}
