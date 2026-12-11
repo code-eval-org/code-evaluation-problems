@@ -1,0 +1,50 @@
+[
+  {
+    "id": "00000000-0000-0000-0019-000000000101",
+    "stdin": "\n\n",
+    "expected_stdout": "0",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0019-000000000102",
+    "stdin": "a\na\n",
+    "expected_stdout": "1",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0019-000000000103",
+    "stdin": "abc\n\n",
+    "expected_stdout": "0",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0019-000000000104",
+    "stdin": "aggtab\ngxtxayb\n",
+    "expected_stdout": "4",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0019-000000000105",
+    "stdin": "aaaa\naa\n",
+    "expected_stdout": "2",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0019-000000000106",
+    "stdin": "abcdef\nabcdef\n",
+    "expected_stdout": "6",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0019-000000000107",
+    "stdin": "abc\ncba\n",
+    "expected_stdout": "1",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0019-000000000108",
+    "stdin": "dynamic\nprogramming\n",
+    "expected_stdout": "3",
+    "is_hidden": true
+  }
+]

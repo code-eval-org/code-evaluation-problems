@@ -1,0 +1,50 @@
+[
+  {
+    "id": "00000000-0000-0000-0014-000000000101",
+    "stdin": "hot\ndog\n5\nhot\ndot\ndog\nlot\nlog\n",
+    "expected_stdout": "3",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0014-000000000102",
+    "stdin": "a\nc\n3\na\nb\nc\n",
+    "expected_stdout": "2",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0014-000000000103",
+    "stdin": "same\nsame\n1\nsame\n",
+    "expected_stdout": "1",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0014-000000000104",
+    "stdin": "lost\nmiss\n5\nmost\nmist\nmiss\nlost\nfist\n",
+    "expected_stdout": "4",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0014-000000000105",
+    "stdin": "lead\ngold\n6\nload\ngoad\ngold\nlead\ngolf\ngoad\n",
+    "expected_stdout": "4",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0014-000000000106",
+    "stdin": "cat\ndog\n3\ncat\ncut\ndog\n",
+    "expected_stdout": "-1",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0014-000000000107",
+    "stdin": "aaa\nzzz\n4\naaa\naaz\nazz\nzzz\n",
+    "expected_stdout": "4",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0014-000000000108",
+    "stdin": "aaaa\nbbbb\n6\naaab\naabb\nabbb\nbbbb\nbaaa\nbbba\n",
+    "expected_stdout": "5",
+    "is_hidden": true
+  }
+]
