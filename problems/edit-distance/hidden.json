@@ -1,0 +1,50 @@
+[
+  {
+    "id": "00000000-0000-0000-0006-000000000101",
+    "stdin": "abc\nabc\n",
+    "expected_stdout": "0",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000102",
+    "stdin": "\n\n",
+    "expected_stdout": "0",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000103",
+    "stdin": "abc\n\n",
+    "expected_stdout": "3",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000104",
+    "stdin": "\nabc\n",
+    "expected_stdout": "3",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000105",
+    "stdin": "intention\nexecution\n",
+    "expected_stdout": "5",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000106",
+    "stdin": "abcdef\nazced\n",
+    "expected_stdout": "3",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000107",
+    "stdin": "sunday\nsaturday\n",
+    "expected_stdout": "3",
+    "is_hidden": true
+  },
+  {
+    "id": "00000000-0000-0000-0006-000000000108",
+    "stdin": "horse\nros\n",
+    "expected_stdout": "3",
+    "is_hidden": true
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "00000000-0000-0000-0010-000000000001",
+    "stdin": "4\n",
+    "expected_stdout": "2",
+    "is_hidden": false
+  },
+  {
+    "id": "00000000-0000-0000-0010-000000000002",
+    "stdin": "8\n",
+    "expected_stdout": "92",
+    "is_hidden": false
+  }
+]

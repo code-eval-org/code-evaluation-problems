@@ -1,0 +1,8 @@
+{
+  "id": "00000000-0000-0000-0000-000000000009",
+  "title": "Maximum Flow",
+  "difficulty": "Hard",
+  "time_limit_ms": 5000,
+  "memory_limit_mb": 256,
+  "output_mode": "normalized"
+}
